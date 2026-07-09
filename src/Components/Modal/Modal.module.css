@@ -6,90 +6,99 @@
 	justify-content: center;
 	left: 0;
 	overflow: hidden;
-	position: absolute;
+	position: fixed;
 	width: 100vw;
 	top: 0;
 	z-index: 11;
 }
 .modalInner {
 	background-color: #fff;
-	padding: 2%;
+	border-radius: var(--radius);
+	padding: 2rem;
 	position: relative;
 	text-align: center;
-	width: 30%;
+	width: min(420px, 90vw);
 }
 .heading {
 	font-size: 24px;
 	margin-top: 0;
+	color: var(--color-text);
 }
 
 .notesForm {
 	margin-bottom: 30px;
 	margin-top: 30px;
 }
+.notesForm p {
+	color: var(--color-text-muted);
+	font-size: 14px;
+}
 .notesForm input {
-	border: 2px solid #77dd77;
-	border-bottom-left-radius: 5px;
-	border-top-left-radius: 5px;
+	border: 2px solid #dbe2ea;
+	border-radius: var(--radius) 0 0 var(--radius);
 	box-sizing: border-box;
 	padding: 10px;
 	width: 75%;
+	transition: var(--transition);
 }
 .notesForm input:focus {
+	border-color: var(--color-accent);
 	outline: none;
 }
 .addNotes {
-	background-color: #77dd77;
-	border-top-right-radius: 5px;
-	border-bottom-right-radius: 5px;
+	background-color: var(--color-accent);
+	border-radius: 0 var(--radius) var(--radius) 0;
 	color: #fff;
 	cursor: pointer;
 	padding: 12px;
-	transition: all 0.3s ease;
+	transition: var(--transition);
 	vertical-align: bottom;
 }
 .addNotes:hover {
-	background-color: #3ace3a;
-	transition: all 0.3s ease;
+	background-color: var(--color-accent-dark);
 }
 
 .closeButton {
+	color: var(--color-text-muted);
 	cursor: pointer;
 	font-size: 20px;
 	position: absolute;
-	right: 1%;
-	top: 2%;
+	right: 1rem;
+	top: 1rem;
+	transition: var(--transition);
 	z-index: 12;
+}
+.closeButton:hover {
+	color: var(--color-danger);
 }
 .navigation {
 	align-items: center;
 	display: flex;
-	font-size: 20px;
+	font-size: 16px;
 	justify-content: space-between;
-	margin-top: 50px;
+	margin-top: 30px;
 }
 .navigation span {
 	align-items: center;
-	background-color: #7777dd;
+	background-color: var(--color-accent);
 	border-radius: 50px;
 	color: #fff;
 	cursor: pointer;
 	display: flex;
 	justify-content: center;
-	padding: 10px 30px;
-	transition: all 0.3s ease;
+	padding: 10px 24px;
+	transition: var(--transition);
 }
 .navigation span:hover {
-	background-color: #5d5df7;
+	background-color: var(--color-accent-dark);
 }
 .navigation svg {
 	padding: 0 5px;
 }
 .navigation .disabled {
-	background-color: #a6a6e9;
+	background-color: #cfd8e3;
 	cursor: not-allowed;
 }
 .navigation .disabled:hover {
-	background-color: #a6a6e9;
-	cursor: not-allowed;
+	background-color: #cfd8e3;
 }
